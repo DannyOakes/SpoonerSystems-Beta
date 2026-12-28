@@ -10,7 +10,7 @@ flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.54 - for invited testers. Please don't share the files or the link.**
+**Beta 0.2 (0.2.10): one version for everyone. The app updates itself to it, whichever version you were on.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),
@@ -31,14 +31,15 @@ it, what it does with the game, and exactly what leaves your PC.
   Windows 10 PC already has it. If the app says it can't start its web engine,
   install the "Evergreen Standalone Installer" from
   <https://developer.microsoft.com/microsoft-edge/webview2/>.
-- An internet connection (the 3D ship view loads its 3D library online).
+- An internet connection for parties, friends, orgs, danger reports, prices and updates.
+  The rest works without one.
 
 Nothing else to install.
 
 ## Install
 
 1. On this page, open **Releases** (right-hand side), and under the newest
-   release click **Source code (zip)** (about 650 MB, mostly ship models).
+   release click **Source code (zip)** (about 940 MB, mostly ship models).
 2. Unzip it somewhere you can write to, for example `Documents\Spooner Systems`.
    Not inside `Program Files`.
 3. Open the unzipped folder and double-click **Start Spooner Systems**.
@@ -53,9 +54,9 @@ The first time it opens, one window walks you through four steps: the terms,
 window), signing in with Twitch or Discord for the social side (or not), and
 notifications over the game. Then:
 
-1. Tap the **spanner** (top right) to open Settings. Its sections are down the
+1. Tap the **gear** (top right) to open Settings. Its pages are down the
    left, and **FIND A SETTING** at the top finds any setting by name.
-2. In **GAME AND KEYS**, under **Game Folders**, click **FIND**. If it doesn't find your game, click
+2. In **GAME**, under **Game Folders**, click **FIND**. If it doesn't find your game, click
    **ADD FOLDER** and pick the folder that holds `LIVE` (and `PTU`), usually
    `C:\Program Files\Roberts Space Industries\StarCitizen`.
 3. If a build shows a cross next to "TELEMETRY IN USER.CFG", click
@@ -68,7 +69,9 @@ Until the game is sending data, the dash runs a demo so you can look around.
 
 ## How it shows on screen
 
-- You pick the screen at first start. **Settings > GENERAL > SCREEN** changes it any
+- **16 languages**: it starts in Windows' own language, and **Settings > LANGUAGE**
+  changes it. Game names stay in English, and so do some messages and longer help texts.
+- You pick the screen at first start. **Settings > SCREEN** changes it any
   time: a map of your screens, **AUTOMATIC**, **FILL THE SCREEN** or
   **FLOATING WINDOW**, and **IDENTIFY SCREENS** (shows each screen's number
   on it). Switching between filling and floating restarts the app.
@@ -83,13 +86,13 @@ Until the game is sending data, the dash runs a demo so you can look around.
   **Screen**, keep it on top, reload, or **Quit**. Double-click the tray icon
   to bring the window to the front.
 - **Game overlay** (on-screen notifications; set at first start, and
-  Settings > OVER THE GAME or tray icon > Game overlay changes it):
+  Settings > GAME OVERLAY or tray icon > Game overlay changes it):
   invites, friend requests, join requests and beacons also show as a banner at
   the top of the game's screen while Star Citizen is in front, so you know to
   answer in the app. You can't click it and it never takes the mouse or
   keyboard from the game. It needs the game in **Borderless** (Windows lets
   nothing draw over exclusive Fullscreen), and it's hidden from OBS.
-- **Stick inputs** (Settings > OVER THE GAME, off until you turn it on): what
+- **Stick inputs** (Settings > GAME OVERLAY, off until you turn it on): what
   your ship is being told to do, drawn over the game: a STRAFE box and a PITCH ·
   YAW box with a dot each, BOOST and ROLL stacked between them, and an up/down
   bar beside the strafe box. Each one follows whatever you've bound to it in
@@ -106,30 +109,89 @@ Until the game is sending data, the dash runs a demo so you can look around.
 It never takes the keyboard from the game: clicking it doesn't pull the game
 out of focus.
 
+## On a tablet, phone or second PC
+
+The dash can also open in the browser of another device on the same home network
+(Wi-Fi or cable). It's off until you switch it on.
+
+1. On your PC: **Settings > GENERAL > USE ON ANOTHER DEVICE > ON**. If Windows asks
+   about the firewall, press **Allow** (private networks).
+2. Scan the QR code with the device's camera, or open the address shown and type
+   the code. Each code adds one device and runs out after 5 minutes. The device stays
+   added until you remove it, so save the page or add it to its home screen.
+3. To press the ship's buttons from it, open **DEVICES** on the PC and press **ALLOW
+   CONTROLS** next to that device. Until then it can only look.
+
+Good to know:
+- Spooner Systems has to be running on your PC, and the presses go to the game there:
+  Star Citizen must be the window in front for the ones that press a key.
+- It shows ON FOOT, FLIGHT, GROUND, MFD, MINING and BLUEPRINTS. SOCIAL, ORG, KEYBINDS and
+  Settings stay on the PC. With controls allowed, the ship and emote wheels,
+  the alert switches and your BLUEPRINTS list work from the device too. What you type in
+  MINING (refinery orders, notes) is kept on the device you typed it on.
+- Touch, or a mouse on a PC. Upright or sideways. On an older phone or tablet, tick **No 3D
+  ship or pilot** when you type the code.
+- Up to 8 devices. **REMOVE** shuts one out at once, and **OFF** shuts them all out.
+- Use it only on your own home network: the link isn't encrypted. It doesn't work away from
+  home, and addresses out on the internet are refused. Don't open your router's ports for it.
+- **It doesn't open?** Check both are on the same network (not a guest Wi-Fi), and that your
+  firewall lets Spooner Systems through on private networks.
+
 ## Using it
 
-- **Tabs**: ON FOOT, FLIGHT, GROUND, MFD, SOCIAL, ORG. **AUTO SWITCH** follows what you're doing.
-  - **Right-click a tab** and pick **OPEN ... IN ITS OWN WINDOW** to have that tab
-    in a window of its own (move it, resize it, pin it on top, close it with its
-    X). While it's out it leaves the tab bar; closing the window puts it back.
-  - **Right-click a panel** (HYDRATION, VELOCITY, POWER, the EVENT LOG...) or an
-    **MFD** for that one panel in a small window of its own. Drag it to move it,
-    drag an edge to resize it (from half to twice its size; it keeps its
-    shape), and use the pin and X in its corner. The MFD tab always keeps four
-    MFDs: the screen that showed a page you popped out moves on to another one.
-  - Settings > LOOK AND LAYOUT > **TABS ON THE BAR** turns tabs you don't use off the bar.
+- **Tabs**: ON FOOT, FLIGHT, GROUND, MFD, SOCIAL, ORG, KEYBINDS, MINING,
+  BLUEPRINTS. **AUTO SWITCH** follows what you're doing.
+  - **Right-click a panel** and pick **POP OUT** for that one panel in a small window of its
+    own. Drag it to move it, drag an edge to resize it, and use the pin and X in its corner.
+    Drag it onto another panel's window to join them.
+  - Settings > GENERAL > **TABS ON THE BAR** turns tabs you don't use off the bar.
 - **Cockpit lock**: stops accidental clicks. To unlock with the mouse,
   **hold** the lock button for a second.
 - **Buttons that press keys** (power, landing gear, lights, flight assists,
   countermeasures...): the dash presses *your* keybind for that action, and
   only while Star Citizen is the window in front.
-  - Settings > GAME AND KEYS > **DASH BUTTON KEYS** says how many it can press,
+  - Settings > GAME > **DASH BUTTON KEYS** says how many it can press,
     and **THE DASH PRESSES** in the KEYBINDS tab lists them. It reads your own
     keybinds; the dash can only press keyboard keys, not stick buttons.
   - **ADD KEYS FOR THE REST** gives any action without a keyboard key
     a spare one. It only changes your keybind file with the game closed, and
     backs it up first.
-- **KEYBINDS tab** (new): every action in the game, with your binds beside the
+- **MAP**: Stanton, Pyro and Nyx in 3D, with the stations, cities, outposts, moons and
+  orbital markers.
+  - It follows your ship by itself, and shows the point you set on the game's map and your
+    jump. Where the game only says "over Yela", the map says so too: it doesn't guess.
+  - Tap a place for its services and **ROUTE HERE**. Every line goes round planets and moons,
+    by an orbital marker (OM) when one is in the way.
+  - **MISSIONS** plots the contract you take, with all its stops in the shortest order.
+    **SERVICES** finds the nearest fuel, repair, clinic and so on. **CARGO** finds runs, from
+    prices players report to uexcorp.space.
+  - **MISSING LOCATION**: standing somewhere the map doesn't have? Press it, name the place,
+    and it goes on your map. Signed in with Twitch or Discord, it's sent to us too, to make the
+    map more accurate for everyone: the app asks you first, once. Nothing else about where you
+    are goes to us. Your location is only shared with people you party with or send a marker to.
+  - **MARKERS**: press **MAKE A MARKER HERE** to save the spot you're at, give it a name and a
+    type, and press **GUIDE ME** to be led back to it. **SEND** shares it with friends, your
+    party or your org, or gives a short code anyone can type in. On the way the app may ask
+    where you are: press **LOCATION CHECK**, which types the game's own `/showlocation` for you.
+  - **LAST KNOWN DEATH**: when you die, the place goes to the top of your markers so you can
+    find your things. It's as exact as the game last said: a spot, a named place, or only the
+    planet or moon.
+  - The panel on the right shows the **local time** where you are, day or night, and when the
+    sun rises or sets.
+  - **REPORT DANGER** tells everyone with the app on your game server about pirates or an
+    interdiction for an hour, with your name on it. The map warns you before you jump through
+    one, and people who pass by are asked if it's still there.
+  - **HOW IT WORKS** (bottom of the map) explains it all in a minute.
+- **Contracts** (the drawer on the right): the ones you hold, with their steps.
+  Each shows the **reputation** it pays and whether it can give a
+  **BLUEPRINT**. Tap the open one's **POSSIBLE REWARDS** for the list. These
+  come from the game's own files, so you don't need a language file. Tap a
+  blueprint's name to open it in **BLUEPRINTS**. A few
+  contracts don't say which kind they are, and those show no rewards.
+  If one stays after you've abandoned it (the game doesn't always say a broken
+  contract is over), open it and tap **REMOVE** twice. That only takes it off
+  this list, not out of the game, and **PUT BACK** under the list undoes it.
+- **KEYBINDS tab**: every action in the game, with your binds beside the
   game's defaults.
   - Search by name or key, or press **PRESS TO FIND** and press a key, mouse
     button or stick button to see what it does. **CLASHES** shows keys doing
@@ -149,12 +211,113 @@ out of focus.
     closed). Setting up sticks for the first time, or the game is open? Use
     **PUT IN THE GAME'S PROFILES**, then pick it in the game under Options >
     Keybindings > Control Profiles.
-- **Layout**: hold a tab, tile or panel title for half a second, then drag it
-  onto another to swap them. **PUT MOVED THINGS BACK** (Settings > LOOK AND LAYOUT) undoes it.
+- **BLUEPRINTS tab** (new): every blueprint, what it needs and who gives it.
+  - Search by item, maker or material, or narrow it by type, kind and size.
+    **OPEN TO ME** keeps the ones your ranks can get, **HIDE WHAT I HAVE** the
+    ones still to find, **NO MISSION TOO** adds those no mission gives.
+    **MY BLUEPRINTS** shows only the ones you have.
+    A search always looks through every blueprint.
+  - **RECIPE**: tick off what you've gathered. Tap an underlined ore for where
+    to mine it. The slider shows what your materials' quality changes.
+  - **MISSIONS THAT GIVE IT**: who offers it, where, the rank it needs and how
+    many blueprints it picks from. Tap one to see the others.
+  - **HUNTING**: the star adds a blueprint. Drag the list into your order; the
+    total at the bottom is what's still to gather for all of them. The ones
+    that can be mined go into **MINING** > **SIGNATURES** > **TARGETS** by
+    themselves.
+  - **REPUTATION**: the game doesn't tell apps your rank, so set it here with
+    − and +. Tap a faction to see its blueprints.
+  - Blueprints you've been given are ticked from your game logs. Older ones may
+    be missing: press **DON'T HAVE IT** to mark one as yours.
+  - **WIKELO**: his ships and items, what he wants for each, and the same
+    checklist and hunting list.
+- **MINING tab** (new): what a scanned rock is. Type the RS number your scan
+  shows (or tap one in **SIGNATURES**) and it says the ore, how many rocks,
+  what's in them and how hard they are to crack. The numbers come from the
+  game's own files. In space, salvage panels show as 2,000 each, and a number
+  no rock fits is salvage debris (a wreck or ship parts); on a planet or moon
+  it shows the likely mixes. Hand and ROC deposits only count on a surface and
+  asteroids only in space (when the game sends telemetry it knows which;
+  without it, it guesses space).
+  - **AUTO-READ** (off until you switch it on, in the RS SCAN title): the app
+    reads the number off your screen while you scan, with Windows' own text
+    reader. Nothing is installed, and the picture is never saved or sent. The
+    tab fills itself in, and an alert at the top of the game screen names the
+    ore. It only looks while Star Citizen is in front (and, when the game sends
+    telemetry, only while you're in a seat, in any ship or vehicle: miners,
+    salvagers or anything else), and only while **MINING** is open, on the bar
+    or in its own window. On any other tab it does nothing, except at a refinery
+    terminal (see **REFINERY** below). While it's on,
+    AUTO SWITCH leaves you on MINING until you pick another tab. It checks the middle of the screen, where the number
+    shows, most often, so the alert comes up quickly, and it never reads the
+    dash's own windows if you have them over the game. The alert needs
+    Borderless or Windowed, like the other notifications. Its size, background
+    and place (drag it on the little screen): Settings > GAME OVERLAY >
+    **MINING SCAN**, with **TEST** to see it; OFF there keeps AUTO-READ filling
+    in the tab with nothing over the game.
+  - **BREAK** (new): can your lasers break the rock in front of you, and what
+    throttle to set. Two tabs on the left edge, **CALC** (the RS keypad) and
+    **BREAK**, slide in and out; tap the open one to put it away. With
+    AUTO-READ on, it reads the mass, resistance and instability off the game's
+    **SCAN RESULTS** panel, and the alert over the game gives the answer: CAN
+    BREAK, ONLY JUST, SHORT BURSTS (too strong even at the laser's lowest, so
+    fire on and off), NEEDS 2 LASERS or CAN'T BREAK. Distances are the ones on
+    the game's LASER RANGE gauge, not the metres on the rock. BREAK empties
+    again when the panel goes away or you switch to Extraction Mode, and there's
+    no alert in that mode; numbers you typed in stay.
+    Without it, tap each number and type it in; if the resistance is red or
+    green, your laser is already counted in it, so switch that over on its
+    keypad. Set your lasers and modules once for each ship with **CHANGE
+    SETUP** (Prospector, MOLE, Golem, Hyun): the game says which ship you're
+    in, but not what's fitted. Tap a gadget to see what it would do before you
+    use one. On a MOLE, tap a laser to leave it out. A number it isn't sure of
+    isn't shown; instability is the hardest to read, so it may show a dash,
+    above all at 1080p. The throttle is worked out from the game's own
+    figures, so use it as a starting point and watch the charge.
+  - **What's in the rock, and your hold** (new): aim at a rock with AUTO-READ on
+    and **WHAT IT IS** shows what it's made of, each part's quality, its share
+    and how many SCU that is, then what's in your hold, how much room is left
+    and the top five ores in it. It stays there after you look away. A new scan
+    number brings the RS answer back; **RS NUMBER** and **ROCK + HOLD** at the
+    top switch between them. A number it can't read shows as ?, and one worked
+    out from the others has a ≈ in front. The quality sits in a box in the ore's
+    colour, stronger the better it is; from A up, the whole row lights up.
+  - **QUALITY**: the eight values a quality can come out as for that ore, and
+    how its odds of a high one compare (by rarity, in Pyro, at Nyx's
+    rock-cracker sites). The letters F to S are players' shorthand.
+  - **Where it spawns**: tap an ore or mineral's name in **SIGNATURES** for the
+    top five places in each system, with its share of the rocks there. Asteroid
+    fields are named by their Lagrange points (HUR L1, PYR5 L1-L5...).
+  - **SIGNATURES**: **MINERALS** (hand and ROC mining, with quality; every hand
+    deposit shows the same RS, so look at the rock), plus a **search** by name
+    or place (Daymar, Aaron Halo, HUR L1).
+    - **TARGETS**: star an ore to keep it here. What the blueprints you're
+      hunting still need is added at the top, with how much, and goes as you
+      tick it off.
+    - **BLUEPRINTS**: the ones you're hunting and their parts. Tap a part once
+      you have it.
+  - **REFINERY** (new, in SIGNATURES): your refinery orders and when each is done.
+    - **By itself**: with AUTO-READ on, open the refinery terminal in game and
+      your orders are added: the station, the ores and the time left. Look at
+      it again any time to put the time right. It looks for the terminal only
+      while you're on foot at a station with a refinery, whichever tab is open;
+      the picture is never saved or sent. Star Citizen's log says nothing when
+      you make an order, so the terminal has to be on screen.
+    - **By hand**: **ADD ORDER**, then the station, ores, method, hours and
+      minutes left, and a note. EDIT or DELETE any order.
+    - **One alert**, when the whole order is done: on the dash, and over the
+      game if ON-SCREEN NOTIFICATIONS are on. It stays in the list as READY, with
+      a number on the MINING tab, until you press CLEAR.
+    - If the game's log says an order is done, that counts too, even one the dash
+      never saw. The log says where, not which one, and often only at login.
+- **Layout**: **EDIT LAYOUT** (top right) lets you drag panels where you want them, resize
+  them from their corner, add or take off panels, and give each its own colour. Each page keeps
+  a layout for each screen shape. **CUSTOM** is a page of your own. **FILL GAPS: ON / OFF**
+  in the edit bar chooses whether panels move up to fill empty space. **RESET ALL**
+  (Settings > LAYOUT) puts every page back.
 - **MFD tab**: pick the page for each screen from its name at the bottom.
-- **Ship hologram**: by default it follows your ship, banking into turns and
-  pitching with climbs. Drag it to look around. Settings > GENERAL > **SHIP HOLOGRAM** has
-  other options.
+- **Ship hologram**: it follows your ship, banking into turns and pitching with climbs. Drag it to
+  look around.
 - **SOCIAL tab** (new, an early test): a party with your friends while you play.
   - Press **START A PARTY** for a short code, and give it to your friends. They
     tap the boxes under **HAVE A CODE?**, type it and press **JOIN**. Each
@@ -164,6 +327,10 @@ out of focus.
     of the party after 2 minutes). Closing the app leaves the party. Also their
     ship, and where they are. Friends in the same place as you appear beside you as
     holograms, with their hull and shields. Tap a ship for its details.
+  - Everyone aboard one ship, seated or walking about inside it, is one
+    hologram: its hull and shields come from whoever is in the pilot's seat,
+    and the rest are listed as its crew (pilot, gunner, or aboard). For this
+    the party also sees which ship you're aboard and whose it is.
   - The party leader can make squads: tap a name and pick a letter.
   - **Quick messages**: tap a name, then the chat icon, and pick a phrase or an
     emote (there's no typing). The whole party sees it by your name.
@@ -193,7 +360,7 @@ out of focus.
   - **CREATE ORG**: make your own and lead it (needs a Twitch or Discord
     sign-in). If you're in an org already, the new one is your affiliate.
   - In your org: **MEMBERS**, **APPLICATIONS**, **RANKS & PERMISSIONS** (the
-    leader decides what each rank may do), **BANS**, and the **ORG PAGE**
+    leader decides what each rank may do), **BANS**, and the **EDIT ORG** tab
     (what others see, and whether the org is **PUBLIC** - in the browser, anyone
     can see who's in it - or **PRIVATE**: members only, join by invite).
   - **Roles**: ranks with **SET ROLES** (the top 3 to begin with) give members
@@ -216,22 +383,30 @@ out of focus.
 
 ## Updates
 
-The app checks for new versions by itself. When one is out, an amber
-**UPDATE AVAILABLE** line appears under the name at the top: click it (or go to
-Settings > **HELP AND UPDATES**) and press **INSTALL**. It downloads the update, installs
+The app checks for new versions by itself. When one is out, it says so at the top right: press
+**INSTALL** there (or go to Settings > **HELP AND UPDATES**). It downloads the update, installs
 it and restarts. Your settings are kept.
 
 ## Good to know
 
-- Everything runs on your PC, and the dash's own page is only served to this PC.
+- **In short, what happens to your data:** the app runs on your PC. Live game data (your ship,
+  health and where you are) is only passed on to the people you party with, and is never saved.
+  The party server saves what the social features need: your player name and friend code and,
+  if you sign in with Twitch or Discord, your friends list, your org and your player card.
+  Mining or map details reach us only when you choose to send a report or share them. Friends,
+  parties and orgs exist only inside Spooner Systems. Everything else, including your own alert
+  sounds and your total playtime, stays on your PC. The full list is in LICENSE (section 6).
+- Everything runs on your PC, and the dash's own page is only served to this PC, plus the devices you add
+  yourself with **USE ON ANOTHER DEVICE** (off until you switch it on).
   What does leave it is listed in LICENSE (section 6). Once a day the app tells
   the party server it's running, with a random number it made for itself and its
   version, so we know how many people use it; **COUNT ME** (Settings > HELP AND UPDATES) turns that
   off. And while you're in a party on the SOCIAL tab, your player name, ship, hull,
   shields, flight mode, speed and the place you're in are sent to the party
-  server (party.citizenspooner.com) for the others in that party. Nothing is
-  kept: a party exists only while people are in it. Leave the party (or close
-  the app) and sending stops.
+  server (party.citizenspooner.com) for the others in that party. Your ship and
+  place are passed on live and never saved: leave the party (or close the app)
+  and they're gone. The server saves only who is in the party, so a restart
+  doesn't end it.
 - **Friends** (SOCIAL > FRIENDS, or the **FRIENDS** and **+** buttons at the
   bottom right of every other tab): in a party, tap someone's name and choose
   ADD FRIEND; once they accept, you see when each other is online and can
@@ -244,7 +419,8 @@ it and restarts. Your settings are kept.
   as a Twitch or Discord mark.
   While the app is open and you have a friend (or are in a party), it stays
   connected to the party server so friends can see you're online and invite
-  you; nothing is kept there. **APPEAR OFFLINE** in the FRIENDS panel hides
+  you. The server saves your player name and friend code, until 30 days after
+  you last connected. **APPEAR OFFLINE** in the FRIENDS panel hides
   you, **FRIEND REQUESTS** switches requests off, and an invite always asks JOIN
   or NO first (it goes after 20 seconds). A friend who's in a party shows
   **JOIN** (an open party: you go straight in) or **REQUEST** (a private party:
@@ -253,23 +429,30 @@ it and restarts. Your settings are kept.
   someone else's. **MOVE TO A NEW APP** (Settings > SOCIAL AND ACCOUNT) links two copies of the app
   (another PC, a reinstall) so they share one friends list. Friends in your org
   show its tag by their name, and the panel's **ORG** view lists just them.
-- **Beacons** (SOCIAL > BEACON): call for **medical help**, **reinforcements**,
-  **mining** help (breaking rocks) or **fuel**; swipe or tap the arrows for the
-  next kind. A beacon starts a party if you're not in one. **SEND TO** picks who
-  gets it: **ORG** (everyone in your org if your rank may send org beacons,
-  otherwise your friends in it) or **FRIENDS** (the ones who've switched that
-  kind on), or
-  **ALL**: your friends, plus anyone using Spooner Systems on **your game
-  server** who has switched on **ALSO FROM ANYONE ON MY SERVER**. Tapping ACCEPT
-  joins your party. People already in your party get it too (if they've
-  switched it on) and answer **ON MY WAY**, which tells you they're coming. It
-  sends your name, where you are and your party code. Getting beacons is
-  **off** until you tick each kind you want, and beacons from people who aren't
-  your friends or in your org also need that extra switch. While it's on, and when you send to
-  ALL, the app tells the party server which game server you're on (the id in
-  the game's log, never its address).
+- **Beacons** (SOCIAL > BEACONS): call for **medical help**, **reinforcements**,
+  **mining** help or **fuel**. **SEND TO** picks who gets it: your org, your
+  friends, or friends plus anyone using Spooner Systems. A beacon only reaches
+  people on **your own game server**. It starts a party if you're not in one.
+  People **offer** to help; you see their name and thumbs, and **ACCEPT** or
+  **DECLINE**. Only the ones you accept join your party and get your location:
+  type `/showlocation` in the game's chat and it's pinned to the top of the
+  party. They tap it to put it in the map's **BEACONS** markers and press GUIDE
+  ME. The app tells you as they get closer. **BEACONS > MINE** keeps your
+  beacons and the ones you answered, with notes only you can see.
+- **Rating**: once someone has reached you (or you them), you can give a thumbs
+  up or down for a day. Friends and org mates can't rate each other, and the
+  same two people count once a week. A helper can also report a trap. Someone
+  several people report can't send beacons for a while. Player cards show the
+  last few reviews, never who wrote them.
+- Someone who leaves your friends list, or an org you were both in, still counts as a friend
+  or org mate for 7 days, so nobody can drop a friend just to rate them.
+- **RADAR LOCK**: when the game says someone has locked onto you, the app says so, by voice
+  and over the game if you have those on.
+- Beacons are **on** for every kind until you switch them off in **BEACONS >
+  SETTINGS**. The app tells the party server which game server you're on (the
+  id in the game's log, never its address).
 - It reads the game's local telemetry and its `Game.log`. It only changes game
-  files when you press **SWITCH ON TELEMETRY** or **ADD KEYBOARD KEYS**, and
+  files when you press **SWITCH ON TELEMETRY** or **ADD KEYS FOR THE REST**, and
   backs them up first.
 - The game doesn't send everything: no ammo counts, and no pitch or roll. The
   hologram's movement is worked out from your heading and speed, so it's an
@@ -285,8 +468,8 @@ Open the **Issues** tab on this page and choose **Bug report** or
 **Suggestion**. For a bug, please attach a crash report, and a screenshot if
 you can:
 
-- **Settings > HELP AND UPDATES > SEND REPORT** sends the app's logs, your settings and your game
-  handle straight to Spooner Systems, into a private place only the developer
+- **Settings > HELP AND UPDATES > SEND REPORT** sends the app's logs, your settings, your game's
+  language and your game handle straight to Spooner Systems, into a private place only the developer
   can see (your Windows username is taken out first). After a crash the
   app also asks, once, whether to send one. Nothing is sent unless you choose to.
 - **SAVE CRASH REPORT** in the same place (or **Save a crash report** in the tray
